@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETED",
+  "run_name": "rimgraph_ablation_v1",
+  "mode": "pilot",
+  "folds": [
+    "ORIGA"
+  ],
+  "seeds": [
+    2029
+  ],
+  "metrics_rows": 7,
+  "prediction_rows": 4550,
+  "completed_at": "2026-12-07 17:28:09",
+  "source_commit": "d71c11be1a13a25ed0352cdde01453c17b234429",
+  "image_size": 320,
+  "batch_size": 2,
+  "grad_accum": 2,
+  "baseline_epochs": 12,
+  "full_epochs": 30,
+  "seg_warmup_epochs": 5,
+  "anatomy_warmup_epochs": 10,
+  "patience": 8,
+  "bootstrap_samples": 500,
+  "threshold_policy": "youden",
+  "train": 1456,
+  "val": 364,
+  "test": 650
+}

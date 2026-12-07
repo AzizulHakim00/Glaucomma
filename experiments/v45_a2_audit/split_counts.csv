@@ -1,0 +1,11 @@
+source,label,count,split
+G1020,0,579,train
+G1020,1,237,train
+REFUGE,0,576,train
+REFUGE,1,64,train
+G1020,0,145,val
+G1020,1,59,val
+REFUGE,0,144,val
+REFUGE,1,16,val
+ORIGA,0,482,test
+ORIGA,1,168,test

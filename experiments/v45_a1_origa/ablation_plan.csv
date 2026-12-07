@@ -1,0 +1,8 @@
+id,name,stage,domain,prototype
+A,global_baseline,global,False,False
+B,B_global_segmentation,global_seg,False,False
+C,C_roi_vcdr,vcdr_only,False,False
+D,D_sector_features,sector_vcdr,False,False
+E,E_graph_attention,full,False,False
+F,F_domain_adversarial,full,True,False
+G,G_prototype_alignment,full,True,True

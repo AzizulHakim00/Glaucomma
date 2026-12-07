@@ -1,0 +1,15 @@
+# New research outputs: keep large or restricted artifacts out of Git
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.pkl
+*.ckpt
+*.safetensors
+*.zip
+Glaucomma_runs/
+DriveMirror/
+data/
+datasets/
+.env
+.env.*

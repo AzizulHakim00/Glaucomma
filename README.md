@@ -1,69 +1,41 @@
-# Glaucomma — RimGraph-DG V4
+# Glaucomma — RimGraph-DG
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AzizulHakim00/Glaucomma/blob/main/Glaucomma_RimGraphDG_Single_Cell.ipynb)
+Anatomy-guided retinal rim graph learning for cross-dataset glaucoma screening from fundus images.
 
-A reproducible Google Colab research pipeline for cross-dataset glaucoma screening using ORIGA, REFUGE, and G1020.
+**Research status (2026-12-07):** V4.5 A–G ORIGA pilot completed; CPU evidence audit completed. V5 is proposed, not trained. Research use only; not a clinically validated screening device.
 
-## Why V4
+## Start here
 
-V4 replaces the unstable deepest-feature segmentation design with a staged, testable research pipeline:
+- [Research overview, objectives and methodology](docs/RESEARCH_OVERVIEW.md)
+- [Research chronology and next experiments](docs/RESEARCH_ROADMAP.md)
+- [A1: completed seven-model ORIGA pilot](experiments/v45_a1_origa/README.md)
+- [A2: repaired statistics and gate audit](experiments/v45_a2_audit/README.md)
+- [A3: frozen-model intervention protocol](experiments/v45_a3_interventions/README.md)
+- [Original single-cell A–G runner](notebooks/v45_ablation_single_cell.py) (archived copy; see run notes)
+- [Legacy V4 documentation](docs/LEGACY_V4_README.md)
 
-- global classification baseline for every held-out dataset;
-- multi-scale ConvNeXt FPN with GroupNorm for optic-disc/cup segmentation;
-- high-resolution differentiable optic-disc ROI pooling;
-- 12-sector polar rim graph built from high-resolution FPN features;
-- separate validity handling for disc, cup, and vCDR annotations;
-- source/class-balanced mini-batches;
-- staged activation: global+segmentation, anatomy fusion, then graph/domain objectives;
-- cross-source perceptual-duplicate detection and fold-specific leakage removal;
-- laterality-aware canonicalization when verified eye-side metadata is available;
-- identity, standard-temperature, and robust-temperature calibration compared on source validation only;
-- bootstrap confidence intervals, calibration, XAI, baseline-versus-full comparison, and an automatic scientific diagnostic report.
+## Latest measured results
 
-## Run
+Training/validation: G1020 + REFUGE. External test: ORIGA, 650 images. Seed 2029; seven models, not the nine-fold/seed multi-domain confirmation experiment.
 
-Open the notebook using the badge, select a T4 GPU runtime, and run its only cell. The notebook is pinned to an immutable V4 code revision and verifies the combined runner with SHA-256 before execution.
+| ID | Model | AUROC | AUPRC |
+|---|---|---:|---:|
+| A | Global baseline | 0.7522 | 0.5195 |
+| B | Segmentation | 0.7731 | 0.5414 |
+| C | ROI + vCDR | 0.7771 | 0.5626 |
+| D | Sector features | 0.7694 | 0.5358 |
+| E | Graph-inclusive fusion | **0.7992** | **0.5774** |
+| F | E + adversarial objective | 0.7206 | 0.4562 |
+| G | F + prototype objective | 0.7416 | 0.5074 |
 
-Default execution runs one seed for:
+A2 repaired the two path-based pairing failures. A vs E: AUROC difference +0.04694, unadjusted paired 95% CI [0.01339, 0.08089]. E vs F: −0.07860, CI [−0.10714, −0.05061]. Model F assigns 99.974% mean gate weight to global features. This is an association, not a demonstrated causal mechanism. E is the development reference, not a selected clinical model.
 
-1. held-out ORIGA;
-2. held-out REFUGE;
-3. held-out G1020;
-4. a global ConvNeXt baseline and the staged RimGraph-DG V4 model in every fold.
+## Repository layout
 
-For a quick loader/runtime check, temporarily set `fast_dev_run=True`. Smoke-test outputs are not paper results.
+Existing root notebooks, runner parts, patches and tests remain unchanged. New work is organized under docs/, notebooks/, and experiments/. The original V4.5 source is pinned at `d71c11be1a13a25ed0352cdde01453c17b234429`.
 
-For final multi-seed statistics after the first complete V4 run is reviewed, use:
+No fundus images, raw patient-level predictions, private absolute paths, or multi-GB model checkpoints are newly published in this research archive. Keep the original Drive artifacts and dataset licenses. The public CSVs are aggregate evidence; they cannot independently reproduce prediction-level statistics without the private evidence archive.
 
-```python
-'seeds': [2029, 2030, 2031]
-```
+## Next action
 
-Enable `run_optuna=True` only after the untuned baseline and full V4 results are scientifically evaluated.
-
-## Output locations
-
-- Colab: `/content/Glaucomma_runs/paper_run_v4/`
-- Drive: `/content/drive/MyDrive/Glaucomma_RimGraphDG/paper_run_v4/`
-- ZIP: `/content/drive/MyDrive/Glaucomma_RimGraphDG/paper_run_v4.zip`
-
-Main outputs include:
-
-- `dataset_audit.csv`
-- `excluded_unlabelled_images.csv`
-- `cross_source_duplicate_candidates.csv`
-- `fold_model_summary.csv`
-- `aggregate_metrics.csv`
-- `baseline_vs_full.csv`
-- `all_external_predictions.csv`
-- `scientific_diagnostic_report.md`
-- `artifact_manifest.csv`
-- split CSVs, `.pt` checkpoints, histories, calibration tables, predictions, figures, and XAI files for each source/seed/model.
-
-## Scientific safeguards
-
-The held-out source is never used for training, validation, early stopping, hyperparameter selection, threshold selection, or probability calibration. Unlabelled challenge images are excluded rather than assigned guessed labels. Fold-specific duplicate candidates matching the held-out source are removed from training. Missing segmentation annotations remain valid classification samples but do not receive fabricated mask or vCDR targets.
-
-## Validation status
-
-GitHub Actions compiles the clean V4 runner and executes an end-to-end synthetic three-source experiment covering model training, segmentation, graph fusion, calibration, checkpoint save/load, and mirrored artifacts. This validates the software path, not the medical performance. Actual publication readiness depends on the resulting external metrics, segmentation quality, confidence intervals, ablations, and independent external validation.
+A3: checkpoint replay and frozen branch interventions, with strict replay parity and stable image identities. Do not launch 63 training runs until the mechanism and matched controls have been audited.
