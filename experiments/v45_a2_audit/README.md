@@ -8,6 +8,7 @@ Completed on the uploaded lightweight evidence archive (65/65 recorded hashes ma
 - [Training history audit](training_history_audit.csv)
 - [Split class counts](split_counts.csv)
 - [Audit notes](audit_notes.txt)
+- [Full original metrics table](original_metrics_verified.csv)
 - [Original metrics summary](../v45_a1_origa/metrics_summary.csv)
 
 The paired, fusion, history and split CSV tables are archived from the A2 audit output; metrics summary is rounded separately.
