@@ -1,0 +1,14 @@
+{
+  "status": "CODE_READY_EXECUTION_PENDING",
+  "models": [
+    "C",
+    "G"
+  ],
+  "device": "cpu",
+  "planned_conditions": 47,
+  "expected_prediction_rows": 30550,
+  "training_epochs": 0,
+  "source_revision": "d71c11be1a13a25ed0352cdde01453c17b234429",
+  "reference_run": "rimgraph_a3_v1_cf65803659aa",
+  "experiment_version": "a3_2_v1"
+}

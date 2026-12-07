@@ -1,0 +1,16 @@
+{
+  "a3_manifest_files_verified": 16,
+  "a1_manifest_files_verified": 65,
+  "a3_prediction_rows": 31200,
+  "conditions": 48,
+  "matched_ids": 650,
+  "source_config_match": true,
+  "split_hash_match": true,
+  "manifest_hash_match": true,
+  "current_input_record_hash_match": true,
+  "root_signature_match": true,
+  "max_metric_or_interval_recompute_error": 1.1102230246251565e-16,
+  "holm_family_size": 62,
+  "holm_rejections": 18,
+  "pkl_verified": false
+}
