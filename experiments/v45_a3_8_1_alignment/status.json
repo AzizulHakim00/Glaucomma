@@ -1,0 +1,12 @@
+{
+  "status": "CODE_READY_EXECUTION_PENDING",
+  "pending_refuge_pairs": 400,
+  "previous_refuge_verified": 400,
+  "confirmed_reversals": 26,
+  "source_images": 1820,
+  "verified_disc": 1416,
+  "verified_cup": 1190,
+  "training_authorized": false,
+  "reference_handle": "victorlemosml/refuge2/versions/1",
+  "reference_provenance": "third-party mirror not independently authenticated"
+}

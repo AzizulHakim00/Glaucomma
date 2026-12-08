@@ -1,12 +1,14 @@
 {
-  "status": "CODE_READY_EXECUTION_PENDING",
+  "status": "COMPLETE_AUDITED",
   "models": [
     "C",
     "G"
   ],
   "device": "cpu",
-  "planned_conditions": 47,
-  "expected_prediction_rows": 30550,
+  "conditions": 47,
+  "prediction_rows": 30550,
+  "combined_conditions": 95,
+  "combined_prediction_rows": 61750,
   "training_epochs": 0,
   "source_revision": "d71c11be1a13a25ed0352cdde01453c17b234429",
   "reference_run": "rimgraph_a3_v1_cf65803659aa",

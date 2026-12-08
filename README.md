@@ -2,7 +2,7 @@
 
 Anatomy-guided retinal rim graph learning for cross-dataset glaucoma screening from fundus images.
 
-**Research status (2026-12-08):** A1–A2 and A3 E/F frozen interventions with A3.1 audit completed; A3.2 C/G CPU notebook ready, execution pending. V5 is proposed, not trained. Research use only; not a clinically validated screening device.
+**Research status (2026-12-08):** A1–A3.8 completed and audited (A3.8 partial semantic verification). A3.8.1 code ready, execution pending. V5 is proposed, not trained. Research use only; not a clinically validated screening device.
 
 ## Start here
 
@@ -12,7 +12,7 @@ Anatomy-guided retinal rim graph learning for cross-dataset glaucoma screening f
 - [A2: repaired statistics and gate audit](experiments/v45_a2_audit/README.md)
 - [A3: completed E/F frozen interventions](experiments/v45_a3_interventions/README.md)
 - [A3.1: corrected statistical and anatomical audit](experiments/v45_a3_1_audit/README.md)
-- [A3.2: C/G extension — ready to run](experiments/v45_a3_2_cg/README.md)
+- [A3.2: C/G extension — completed and audited](experiments/v45_a3_2_cg/README.md)
 - [A3.2 single-cell CPU notebook](notebooks/Glaucomma_V45_A3_2_CPU_Single_Cell.ipynb)
 - [Original single-cell A–G runner](notebooks/v45_ablation_single_cell.py) (archived copy; see run notes)
 - [Legacy V4 documentation](docs/LEGACY_V4_README.md)
@@ -58,6 +58,17 @@ Existing root notebooks, runner parts, patches and tests remain unchanged. New w
 
 No fundus images, raw patient-level predictions, private absolute paths, or multi-GB model checkpoints are newly published in this research archive. Keep the original Drive artifacts and dataset licenses. The public CSVs are aggregate evidence; they cannot independently reproduce prediction-level statistics without the private evidence archive.
 
-## Next action
+## Latest experiments and next action
 
-A3.2: run C/G frozen interventions on CPU with the existing Drive checkpoints, verify replay and cross-run provenance, and upload the lightweight result archive. A3.3: source-only frozen feature probes. Then plan matched A4/A5 training and V5. Do not launch 63 training runs yet.
+- [A3.2 — Combined frozen interventions](experiments/v45_a3_2_cg/README.md) — Complete; independently audited.
+- [A3.3 — Frozen feature probes](experiments/v45_a3_3_probes/README.md) — Complete; independently audited.
+- [A3.4 — Structural-prior decision fusion](experiments/v45_a3_4_decision_fusion/README.md) — Complete; independently audited.
+- [A3.5 — Source-domain failure analysis](experiments/v45_a3_5_domain_failure/README.md) — Complete; independently audited.
+- [A3.6 — Ground-truth consistency audit](experiments/v45_a3_6_ground_truth/README.md) — Complete; independently audited.
+- [A3.7 — G1020 semantic verification](experiments/v45_a3_7_semantic/README.md) — Complete; independently audited.
+- [A3.8 — Exact-reference REFUGE verification](experiments/v45_a3_8_refuge/README.md) — Complete with unresolved references; independently audited.
+- [A3.8.1 — Resolution-aware reference alignment](experiments/v45_a3_8_1_alignment/README.md) — Code ready; execution pending.
+
+A3.8 confirmed 400 additional REFUGE cup targets and 15 historical reversals; total 26 reference-supported reversals, 1,416 disc targets, 1,190 cup targets, 404 unresolved disc targets. Remaining 400 REFUGE pairs have different dimensions. Do not infer identity from filenames alone. [Run A3.8.1 in Colab](https://colab.research.google.com/github/AzizulHakim00/Glaucomma/blob/main/notebooks/Glaucomma_V45_A3_8_1_CPU_Single_Cell.ipynb) next; actual alignment results pending. No training authorized.
+
+[Evidence catalog and private archive checksums](docs/EVIDENCE_CATALOG.md). [Updated roadmap](docs/RESEARCH_ROADMAP.md). [Notebook index](notebooks/README.md).

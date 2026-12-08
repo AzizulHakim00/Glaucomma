@@ -1,0 +1,3 @@
+original_partition,mask_shape,image_shape,reference_shape,image_identity,candidate_action,n,verified_cup,flagged
+train,2056x2124,2056x2124,2056x2124,exact_bytes,verified_compact_label_2,400,400,15
+val,1634x1634,1634x1634,1940x1940,pixel_mismatch,hold_shape_or_palette_mismatch,400,0,12

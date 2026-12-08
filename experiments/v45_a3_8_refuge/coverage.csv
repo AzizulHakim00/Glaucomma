@@ -1,0 +1,5 @@
+source,split,n,classification,disc,cup
+G1020,train,816,816,812,624
+G1020,val,204,204,204,166
+REFUGE,train,640,640,316,316
+REFUGE,val,160,160,84,84
