@@ -13,8 +13,12 @@ Private archives are kept outside public GitHub. Full audit ZIPs contain reprodu
 | A3.6 | rimgraph_a3_6_v1_6b6202fc742a_LIGHTWEIGHT.zip | d42924fe03ecea5f07ee0b39dcb3e9ad1ac2dd4fc430d7a4bc73ed6ad3724fdb |
 | A3.7 | rimgraph_a3_7_v1_c19a58ceb4f5_LIGHTWEIGHT.zip | b4d189a44b7ce7da6e4a018fee02d3c90fe9d180c57468f2141245e825c3efe0 |
 | A3.8 | rimgraph_a3_8_v2_auto_reference_407591034fb2_LIGHTWEIGHT.zip | 9982f4751ef761f1da0eea208a5a2bf99e1a6fb25a92a7de174a562ed06fa805 |
-| A3.8.1 | Not yet produced | Pending |
+| A3.8.1 | rimgraph_a3_8_1_v1_image_alignment_b67d188653ee_LIGHTWEIGHT.zip | f1ba8a256418c7b17b204045d36726b355968139460bab142f41e1699d9127f4 |
+| A3.8.2 | rimgraph_a3_8_2_v1_cross_identity_5cfd1195912f_LIGHTWEIGHT.zip | 1abab6b36d4a79cc7d9cf7c1c60feff56d346e877160d21bf2e96ba2cbf73504 |
+| A4.1 interim | Pasted markdown(1).md (private log, not final ZIP) | 971cdece989c7cdd6591decd10df6ed3846042e763951d3938817d01c49fa168 |
 
 ## Aggregate table provenance
 
 A3.2 origa_auroc.csv: pivot of combined_intervention_summary.csv; A3.3 origa_auroc.csv: probe_summary.csv filtered to test/ORIGA; A3.4 origa_auroc.csv: summary.csv filtered to test/ORIGA; source_locked_choices.csv: corresponding audited table rounded to six decimals; A3.5 structural_auroc.csv: structural_probe_metrics.csv filtered to all-cup subset, G1020 and REFUGE; A3.6 measurement_auroc.csv: measurement_reproduction.csv selected columns; A3.7 and A3.8 coverage and partition tables: corresponding audit tables. Blank cells mean inactive branches, not zero. Full source data and independent audit code remain in private archives.
+
+A3.8.1–A3.8.2 aggregate excerpts checked against uploaded ZIPs and pinned hashes. A4.1 interim_history_H.csv transcribes explicit log rows 2–12; not the original history file. No model weights or final A4.1 evidence supplied.

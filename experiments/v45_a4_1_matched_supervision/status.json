@@ -1,0 +1,47 @@
+{
+  "status": "TRAINING_INTERIM_LOG_ONLY",
+  "snapshot_date": "2026-12-10",
+  "run_id": "rimgraph_a4_1_v1_matched_supervision_9780683bc6d0",
+  "source_log_sha256": "971cdece989c7cdd6591decd10df6ed3846042e763951d3938817d01c49fa168",
+  "reported_prior_hashes_pass": 56,
+  "reported_input_cache": 1820,
+  "seed": 2029,
+  "epochs_per_arm": 30,
+  "attempts_per_epoch": 364,
+  "total_attempts": 21840,
+  "H": {
+    "completed_epochs": 12,
+    "last_logged_checkpoint": {
+      "epoch": 13,
+      "next_micro": 384,
+      "optimizer_attempts": 4560
+    },
+    "last_printed": {
+      "epoch": 13,
+      "microbatch": 464,
+      "optimizer_attempts": 4600
+    },
+    "amp_skips": 7,
+    "epoch_metrics_available": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "C": {
+    "status": "NOT_STARTED_IN_LOG",
+    "observed_attempts": 0
+  },
+  "remaining_from_checkpoint": 17280,
+  "checkpoint_hashes_independently_verified": false,
+  "final_evidence_available": false,
+  "corrected_supervision_effect_established": false
+}

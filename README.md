@@ -2,7 +2,7 @@
 
 Anatomy-guided retinal rim graph learning for cross-dataset glaucoma screening from fundus images.
 
-**Research status (2026-12-08):** A1–A3.8 completed and audited (A3.8 partial semantic verification). A3.8.1 code ready, execution pending. V5 is proposed, not trained. Research use only; not a clinically validated screening device.
+**Research status (2026-12-10):** A1–A3.8.2 complete and audited; unresolved reference identities retained. A4.1 matched training in progress: H 12 complete epochs, logged checkpoint 4,560/21,840 attempts (20.88% combined), C pending. V5 proposed, not trained. Research only.
 
 ## Start here
 
@@ -17,7 +17,7 @@ Anatomy-guided retinal rim graph learning for cross-dataset glaucoma screening f
 - [Original single-cell A–G runner](notebooks/v45_ablation_single_cell.py) (archived copy; see run notes)
 - [Legacy V4 documentation](docs/LEGACY_V4_README.md)
 
-## Latest measured results
+## A1 historical measured results
 
 Training/validation: G1020 + REFUGE. External test: ORIGA, 650 images. Seed 2029; seven models, not the nine-fold/seed multi-domain confirmation experiment.
 
@@ -67,8 +67,10 @@ No fundus images, raw patient-level predictions, private absolute paths, or mult
 - [A3.6 — Ground-truth consistency audit](experiments/v45_a3_6_ground_truth/README.md) — Complete; independently audited.
 - [A3.7 — G1020 semantic verification](experiments/v45_a3_7_semantic/README.md) — Complete; independently audited.
 - [A3.8 — Exact-reference REFUGE verification](experiments/v45_a3_8_refuge/README.md) — Complete with unresolved references; independently audited.
-- [A3.8.1 — Resolution-aware reference alignment](experiments/v45_a3_8_1_alignment/README.md) — Code ready; execution pending.
+- [A3.8.1 — Resolution-aware reference alignment](experiments/v45_a3_8_1_alignment/README.md) — Complete; no additional identities.
+- [A3.8.2 — Cross-distribution identity audit](experiments/v45_a3_8_2_identity/README.md) — Complete; controls passed, no new matches.
+- [A4.1 — Matched supervision interim](experiments/v45_a4_1_matched_supervision/README.md) — In progress.
 
-A3.8 confirmed 400 additional REFUGE cup targets and 15 historical reversals; total 26 reference-supported reversals, 1,416 disc targets, 1,190 cup targets, 404 unresolved disc targets. Remaining 400 REFUGE pairs have different dimensions. Do not infer identity from filenames alone. [Run A3.8.1 in Colab](https://colab.research.google.com/github/AzizulHakim00/Glaucomma/blob/main/notebooks/Glaucomma_V45_A3_8_1_CPU_Single_Cell.ipynb) next; actual alignment results pending. No training authorized.
+A3.8–A3.8.2 final coverage: 1,416 discs, 1,190 cups/vCDR, 26 supported reversals, 404 unresolved discs. Resume original A4.1 notebook after confirming permissions. [Interim training report](experiments/v45_a4_1_matched_supervision/README.md); no final comparison yet.
 
 [Evidence catalog and private archive checksums](docs/EVIDENCE_CATALOG.md). [Updated roadmap](docs/RESEARCH_ROADMAP.md). [Notebook index](notebooks/README.md).

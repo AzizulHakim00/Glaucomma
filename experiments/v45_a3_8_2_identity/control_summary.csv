@@ -1,0 +1,2 @@
+gallery_images,gallery_masks,exact_pass,resize_retrieval_pass,resize_alignment_pass,positive_controls,negative_candidates,negative_accepts,pending_queries,shortlisted_comparisons,max_query_matches,required_matches,min_control_matches,max_control_matches
+1200,1200,20,20,20,20,61,0,400,1422,26,50,124,1997

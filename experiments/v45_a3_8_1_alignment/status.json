@@ -1,12 +1,21 @@
 {
-  "status": "CODE_READY_EXECUTION_PENDING",
-  "pending_refuge_pairs": 400,
-  "previous_refuge_verified": 400,
-  "confirmed_reversals": 26,
-  "source_images": 1820,
+  "status": "COMPLETE_WITH_UNRESOLVED_REFERENCES",
+  "pending_processed": 400,
+  "new_verified_disc": 0,
+  "new_verified_cup": 0,
   "verified_disc": 1416,
   "verified_cup": 1190,
+  "verified_vcdr": 1190,
+  "classification_retained": 1820,
+  "confirmed_reversals": 26,
+  "unresolved_disc": 404,
+  "unverified_cup": 630,
   "training_authorized": false,
   "reference_handle": "victorlemosml/refuge2/versions/1",
-  "reference_provenance": "third-party mirror not independently authenticated"
+  "official_provenance_authenticated": false,
+  "image_alignment_pass": 0,
+  "previous_exact_refuge_preserved": 400,
+  "export_hashes_verified": 9,
+  "prior_hashes_verified": 32,
+  "archive_sha256": "f1ba8a256418c7b17b204045d36726b355968139460bab142f41e1699d9127f4"
 }

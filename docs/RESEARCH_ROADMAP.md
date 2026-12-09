@@ -1,6 +1,6 @@
 # Research chronology and roadmap
 
-Updated 2026-12-08. Preserve earlier checkpoints and immutable experiment directories. Original V4.5 source revision: d71c11be1a13a25ed0352cdde01453c17b234429.
+Updated 2026-12-10. Preserve earlier checkpoints and immutable experiment directories. Original V4.5 source revision: d71c11be1a13a25ed0352cdde01453c17b234429.
 
 ## Completed
 - V4–V4.5: baseline architecture, training and mask audit safeguards.
@@ -14,13 +14,18 @@ Updated 2026-12-08. Preserve earlier checkpoints and immutable experiment direct
 - [A3.7 — G1020 semantic verification](../experiments/v45_a3_7_semantic/README.md): Complete; independently audited. 790 G1020 cups match named polygon label 2 perfectly; 1,016 discs verified; 11 historical reversals supported. Four unresolved G1020 training cases; 226 verified disc-only cases. All 800 REFUGE records pending at this stage. All classification labels retained.
 - [A3.8 — Exact-reference REFUGE verification](../experiments/v45_a3_8_refuge/README.md): Complete with unresolved references; independently audited. Separate Kaggle mirror victorlemosml/refuge2 version 1: 800 pairs found; 400 exact-byte image matches and perfect semantic Dice. 400 original validation partition pairs rejected for dimension mismatch (1634x1634 vs 1940x1940). 15 REFUGE reversals supported; 26 total. 1,416 disc and 1,190 cup targets verified; 404 unresolved. Mirror provenance unauthenticated, training unauthorized.
 
+- [A3.8.1](../experiments/v45_a3_8_1_alignment/README.md): complete; 0/400 new alignments.
+- [A3.8.2](../experiments/v45_a3_8_2_identity/README.md): complete; controls passed; 0 new identities from 1,422 shortlisted candidates. End mirror recovery.
+
+## In progress
+- [A4.1](../experiments/v45_a4_1_matched_supervision/README.md): H epoch 13, checkpoint attempt 4,560/21,840; C not observed starting.
+
 ## Next action
-- [ ] [A3.8.1 image-only alignment](../experiments/v45_a3_8_1_alignment/README.md): run current single-cell CPU notebook with previous Drive artifacts and pinned mirror version. Verify remaining 400 cases; upload evidence ZIP and audit before authorizing training. No need to rerun A3.8.
 - [ ] Confirm reference provenance and resolve or mask unresolved supervision. Preserve classification labels. Do not equate annotation agreement with clinical truth.
-- [ ] A4.1 matched historical vs corrected supervision; identical architecture, split, seed, training stages and availability masks; plan controlled comparisons before evaluating new outcomes.
+- [ ] Finish A4.1 fixed 30-epoch arms; audit final evidence and paired comparisons.
 - [ ] A4.2 matched adversarial-strength and prototype-only controls.
 - [ ] A5 multi-seed/multi-domain confirmation with patient grouping and untouched external cohort.
 - [ ] V5 reliability-aware anatomy-preserving architecture; source-only selection, calibration, robustness and independent evaluation.
 - [ ] Manuscript and reproducibility package.
 
-No new deep training after A1. ORIGA is now exploratory because it has been repeatedly evaluated. Single seed, patient independence unverified, third-party REFUGE reference provenance unauthenticated. Do not claim SOTA, clinical validity or causal effects from frozen probes.
+A4.1 is the first new deep training after A1; interim logs only. ORIGA is now exploratory because it has been repeatedly evaluated. Single seed, patient independence unverified, third-party REFUGE reference provenance unauthenticated. Do not claim SOTA, clinical validity or causal effects from frozen probes.

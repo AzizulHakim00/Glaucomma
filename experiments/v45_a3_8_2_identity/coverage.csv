@@ -1,0 +1,5 @@
+source,split,classification_keep,verified_disc_target,verified_cup_target,verified_vcdr_target
+G1020,train,816,812,624,624
+G1020,val,204,204,166,166
+REFUGE,train,640,316,316,316
+REFUGE,val,160,84,84,84
